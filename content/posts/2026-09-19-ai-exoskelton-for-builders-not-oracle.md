@@ -212,13 +212,13 @@ The field engineer works in reverse:
 > **The Craftsman's Golden Rule: AI at Design Time, Determinism at Runtime**  
 > Maximize AI models upstream for mathematical modeling, architectural exploration, and rigorous test harness generation. But in production, inside the hot path: **zero tokens, zero inference latency, and zero probabilistic risk**. The runtime must be 100% deterministic and execute at bare-metal speed.
 
-### 3.4 Domain Empowerment: Sparring Partners, Personas, and Exploration
+### 3.4 Domain Empowerment: Maieutics, Sparring Partners, and Exploration
 
 This craftsman posture does not end at the borders of computer science. **It applies with equal force to any professional who refuses passivity in their craft.**
 
 Today, many approach AI through the lens of replacement anxiety or use it as an alibi to mask sloppy execution. This is the eternal trap of the Oracle: waiting for the machine to dictate answers or complaining about its hallucinations.
 
-For the practitioner and domain craftsman (whether an engineer, financial controller, lawyer, logistician, or physician), the AI exoskeleton opens instead an **unprecedented space for exploration and empowerment**:
+For the practitioner and domain craftsman (whether an engineer, financial controller, lawyer, logistician, or physician), the AI exoskeleton opens instead an **unprecedented space for maieutics and empowerment**:
 
 ```mermaid
 flowchart TD
@@ -226,14 +226,24 @@ flowchart TD
         direction TB
         P1["Fear of Replacement & Passivity"] --> P2["• Vague prompts lacking mental models<br>• Shirking accountability: 'The AI said so'<br>• Progressive decay of critical judgment"]
     end
-    subgraph Active["✅ THE CRAFTSMAN POSTURE: THE SPARRING PARTNER"]
+    subgraph Active["✅ THE CRAFTSMAN POSTURE: MAIEUTICS & SPARRING PARTNER"]
         direction TB
-        A1["Domain Mastery & Deep Curiosity"] --> A2["<b>The Exoskeleton as a Personal Lab:</b><br>• <b>Roleplay & Personas:</b> Stress-test ideas against merciless critics<br>• <b>Adjacent Exploration:</b> Digest a neighboring domain in 2 hours<br>• <b>Frugal Prototyping:</b> Validate hypotheses without waiting"]
+        A1["Domain Mastery & Deep Curiosity"] --> A2["<b>The Exoskeleton as a Dialectical Workshop:</b><br>• <b>Maieutics (50+ turns):</b> Diverge, confront, trim every 15-20 msgs<br>• <b>Roleplay & Personas:</b> Stress-test ideas against merciless critics<br>• <b>Exploration & Isomorphisms:</b> Bridge domain, research & CS<br>• <b>Frugal Prototyping:</b> Validate hypotheses without waiting"]
     end
 ```
 
-#### 1. The Sparring Partner and Roleplay (*Personas*)
-The hands-on practitioner does not ask AI to write their report. They use it as a **devil's advocate and critical mirror**:
+#### 1. Iterative Maieutics: Thinking Across 50+ Exchanges Without Tunnel Vision
+Running counter to the myth of "autonomous AGI" that solves everything in a single prompt while the human watches from the sidelines, the true strength of the exoskeleton lies in **maieutics**: a long dialectical loop (often 50+ exchanges in the same thread) where AI helps the craftsman give birth to their own thinking.
+
+The process is neither linear nor a one-shot magic trick:
+* **Diverge and confront:** You throw out raw intuitions, test hypotheses, and deliberately provoke collisions of ideas.
+* **In-flight *Cleanup* (every 15–20 messages):** Beyond a certain depth, any conversation builds its own **tunnel vision**—and the model, through contextual inertia, tends to validate and extend the initial path. The goal is not to wipe the slate clean in a brand-new thread, but to **trim mid-flight**: call a hard stop, prune dead ends, re-center on the actual need, and keep going in the same session to explore alternative paths.
+* **Re-anchor to fundamentals and isomorphisms:** Within that pruned iteration, you connect a field intuition back to the state of the art in research, computer science fundamentals, cognitive psychology, or an **isomorphism** drawn from the target domain. The AI does not think *for* the human: it sustains creative tension while the human steers convergence.
+
+This maieutic loop belongs squarely to the **exploratory and design phase**: it clears the fog and crystallizes structural choices. Once you shift into **pure development**, you switch regimes: you set the open-ended loop aside and open focused execution threads grounded in strict context (architecture notes, **ADRs** — *Architecture Decision Records*, frozen schemas).
+
+#### 2. The Sparring Partner and Roleplay (*Personas*)
+Once the invariants have been surfaced through maieutics, the hands-on practitioner still does not ask AI to write their report. They use it as a **devil's advocate and critical mirror**:
 * *« Act as a ruthless regulatory auditor and attack every vulnerability in my business continuity plan. »*
 * *« Take the role of a skeptical enterprise client reviewing this architectural proposal and list your strongest objections. »*  
 Within minutes, the practitioner exposes their intuition to rigorous simulated scrutiny, systematically eliminating blind spots.
@@ -243,7 +253,7 @@ Within minutes, the practitioner exposes their intuition to rigorous simulated s
 > Roleplay simulations or legal/financial explorations cannot rely on an unconstrained stochastic token generator. Without formal constraints, models fabricate fictitious precedents or imaginary tax rules.  
 > This is where **grounding via formal ontologies and knowledge graphs** becomes the absolute cornerstone: constraining the AI within a verifiable factual structure to guarantee mathematical rigor (explored in depth in [**§4.3: The Power of Ontologies**](#43-the-power-of-ontologies-and-strict-schemas)).
 
-#### 2. Frictionless Exploration and the Scientific Awakening of Craft
+#### 3. Frictionless Exploration and the Scientific Awakening of Craft
 How many bold ideas have been abandoned simply because they required mastering an adjacent domain (advanced statistical modeling, obscure regulatory standards, complex flow dynamics)?  
 The AI exoskeleton removes the friction of the unfamiliar: it translates complex concepts into domain-specific terms and illuminates the underlying theoretical bridges.
 
@@ -256,7 +266,7 @@ By sparring with their exoskeleton, the field practitioner weaves unexpected con
 
 What was once locked within academic ivory towers becomes a day-to-day modeling instrument directly in the hands of the domain practitioner.
 
-#### 3. Prototyping Without Dispersal
+#### 4. Prototyping Without Dispersal
 This is not about foolishly reinventing the wheel out of pride or rebuilding a custom ERP in isolation: delegating commodity primitives to proven SaaS and open-source software remains fundamental common sense.  
 Yet for the **last mile**, the specific edge case or the operational bottleneck paralyzing a team: the domain expert is no longer powerless. They can design, test, and execute a deterministic prototype in hours on their local machine (such as a DuckDB/Python script reconciling 50 recalcitrant Excel workbooks in 1 second).
 

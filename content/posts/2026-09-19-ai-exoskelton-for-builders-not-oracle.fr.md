@@ -212,13 +212,13 @@ L'ingénieur de terrain procède à l'inverse :
 > **La Règle d'Or de l'Artisan : IA au Design-time, Déterminisme au Runtime**  
 > Maximisez l'utilisation des modèles d'IA en amont pour la modélisation mathématique, l'exploration d'architecture et la génération de harnais de tests rigoureux. Mais en production, dans la boucle chaude : **zéro token, zéro latence d'inférence et zéro risque probabiliste**. Le runtime doit être 100 % déterministe et s'exécuter à la vitesse du silicium.
 
-### 3.4 L'Émancipation du Métier : Sparring-Partner, Personas et Exploration
+### 3.4 L'Émancipation du Métier : Maïeutique, Sparring-Partner et Exploration
 
 Cette posture ne s'arrête pas aux frontières de l'informatique. **Elle s'applique avec la même force à tout professionnel qui refuse la passivité dans son métier.**
 
 Aujourd'hui, beaucoup abordent l'IA sous le prisme de la peur du remplacement ou s'en servent d'alibi pour masquer un travail approximatif. C'est l'éternel travers de l'Oracle : attendre que la machine dicte la réponse ou se plaindre de ses approximations.
 
-Pour le praticien et l'artisan de métier (qu'il soit ingénieur, contrôleur de gestion, juriste, logisticien ou médecin), l'exosquelette de l'IA ouvre au contraire un **espace d'exploration et d'émancipation inédit** :
+Pour le praticien et l'artisan de métier (qu'il soit ingénieur, contrôleur de gestion, juriste, logisticien ou médecin), l'exosquelette de l'IA ouvre au contraire un **espace de maïeutique et d'émancipation inédit** :
 
 ```mermaid
 flowchart TD
@@ -226,14 +226,24 @@ flowchart TD
         direction TB
         P1["Peur du remplacement & Passivité"] --> P2["• Prompts vagues sans modèle mental<br>• Dédouanement : 'C'est l'IA qui l'a dit'<br>• Perte progressive de l'esprit critique"]
     end
-    subgraph Active["✅ LA POSTURE ARTISAN : LE SPARRING-PARTNER"]
+    subgraph Active["✅ LA POSTURE ARTISAN : MAÏEUTIQUE & SPARRING-PARTNER"]
         direction TB
-        A1["Maîtrise du Métier & Curiosité"] --> A2["<b>L'Exosquelette comme Laboratoire Personnel :</b><br>• <b>Roleplay & Personas :</b> Stress-tester une idée face à un auditeur impitoyable<br>• <b>Exploration adjacente :</b> Assimiler en 2h un domaine connexe<br>• <b>Prototypage frugal :</b> Valider une hypothèse sans attendre"]
+        A1["Maîtrise du Métier & Curiosité"] --> A2["<b>L'Exosquelette comme Atelier Dialectique :</b><br>• <b>Maïeutique (+50 échanges) :</b> Diverger, confronter, trimmer à 15-20 msg<br>• <b>Roleplay & Personas :</b> Stress-tester une idée face à un auditeur<br>• <b>Exploration & Isomorphismes :</b> Relier métier, recherche & CS<br>• <b>Prototypage frugal :</b> Valider une hypothèse sans attendre"]
     end
 ```
 
-#### 1. Le Sparring-Partner et le Jeu de Rôles (*Personas*)
-L'artisan de terrain ne demande pas à l'IA d'écrire son rapport à sa place. Il s'en sert comme d'un **miroir contradicteur** :
+#### 1. La Maïeutique Itérative : Penser en +50 Échanges sans S'Enferrer
+À contre-courant du mythe de l'« AGI autonome » qui résoudrait tout en un prompt pendant que l'humain regarde ailleurs, la vraie force de l'exosquelette réside dans la **maïeutique** : une boucle dialectique longue (souvent plus de 50 échanges dans un même fil) où l'IA aide l'artisan à faire accoucher sa propre pensée.
+
+Le processus n'a rien d'un long fleuve tranquille ni d'un *one-shot* magique :
+* **Diverger et confronter :** On balance des intuitions brutes, on teste des hypothèses, on provoque des collisions d'idées.
+* **Le *Cleanup* à chaud (tous les 15–20 messages) :** Passé un certain seuil, toute conversation crée son propre **effet tunnel** — et le modèle, par inertie contextuelle, tend à valider et prolonger la première piste amorcée. Il ne s'agit pas de repartir d'une feuille blanche dans un nouveau fil, mais de **trimmer en plein vol** : poser un arrêt net, élaguer les fausses pistes, recentrer sur le besoin réel et continuer la session pour explorer d'autres voies.
+* **Recoller aux fondamentaux et aux isomorphismes :** C'est dans cette itération nettoyée que l'on raccroche une intuition de terrain à l'état de l'art de la recherche, aux fondamentaux de l'informatique théorique, à la psychologie cognitive ou à un **isomorphisme** issu du métier cible. L'IA ne pense pas à la place de l'humain : elle maintient la tension créative pendant que l'humain garde la main sur la convergence.
+
+Cette maïeutique appartient clairement à la **phase exploratoire et de design** : elle sert à défricher le problème et à cristalliser les choix structurants. Dès que l'on bascule dans le **pur développement**, on change de régime : on laisse la boucle ouverte de côté pour ouvrir des conversations d'exécution ciblées, ancrées dans un contexte strict (notes d'architecture, **ADR** — *Architecture Decision Records*, schémas figés).
+
+#### 2. Le Sparring-Partner et le Jeu de Rôles (*Personas*)
+Une fois les invariants dégagés par la maïeutique, l'artisan de terrain ne demande toujours pas à l'IA d'écrire son rapport à sa place. Il s'en sert comme d'un **miroir contradicteur** :
 * *« Agis comme un auditeur réglementaire impitoyable et attaque chaque faille de mon plan de continuité d'activité. »*
 * *« Prends le rôle d'un client sceptique face à cette proposition d'architecture et liste tes objections majeures. »*  
 En quelques minutes, l'artisan confronte son intuition à une simulation rigoureuse de la réalité pour en éliminer les angles morts.
@@ -243,7 +253,7 @@ En quelques minutes, l'artisan confronte son intuition à une simulation rigoure
 > Une simulation de jeu de rôles ou une exploration juridique/financière ne peut reposer sur un simple générateur stochastique de tokens en roue libre. Sans contraintes formelles, le modèle invente des précédents fictifs ou des règles fiscales imaginaires.  
 > C'est ici que **l'ancrage (*grounding*) par les ontologies formelles et les graphes de connaissances** devient la clé de voûte absolue : contraindre l'IA dans une structure de faits vérifiables pour garantir une rigueur mathématique (nous y revenons en détail au [**§4.3 : La Force des Ontologies**](#43-la-force-des-ontologies--le-vrai-web-30-et-la-souverainet%C3%A9)).
 
-#### 2. L'Exploration Décomplexée et l'Éveil Scientifique des Métiers
+#### 3. L'Exploration Décomplexée et l'Éveil Scientifique des Métiers
 Combien d'idées audacieuses ont été abandonnées parce qu'elles exigeaient de maîtriser un domaine connexe (un calcul statistique poussé, une norme juridique obscure, un modèle de flux complexe) ?  
 L'exosquelette de l'IA efface la friction de l'inconnu : il traduit les concepts complexes dans les termes du métier et suggère les ponts théoriques sous-jacents.
 
@@ -256,7 +266,7 @@ En dialoguant avec son exosquelette, l'expert de terrain tisse des connexions in
 
 Ce qui était autrefois confiné aux tours d'ivoire de la recherche académique devient un instrument de modélisation quotidien à la disposition du praticien de terrain.
 
-#### 3. Prototyper sans s'Éparpiller
+#### 4. Prototyper sans s'Éparpiller
 Il ne s'agit pas de réinventer la roue par orgueil ou de reconstruire son propre ERP dans son coin : déléguer les briques génériques à des solutions logicielles et SaaS éprouvées reste une marque de bon sens.  
 Mais pour le **dernier kilomètre**, le cas particulier ou le goulot d'étranglement qui paralyse une équipe : l'expert métier n'est plus impuissant. Il est capable de concevoir, tester et exécuter un prototype déterministe en quelques heures sur son poste de travail (par exemple un script DuckDB/Python qui croise 50 classeurs Excel récalcitrants en 1 seconde).
 
